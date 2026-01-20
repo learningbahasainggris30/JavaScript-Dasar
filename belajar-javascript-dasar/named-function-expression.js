@@ -1,0 +1,5 @@
+const hitungFaktorial = function faktorial(n) {
+  if (n <= 1) return 1;
+  return n * faktorial(n - 1);
+};
+console.log(hitungFaktorial(5)); // Output: 120
